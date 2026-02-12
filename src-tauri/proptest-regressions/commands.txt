@@ -1,0 +1,7 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 9b4e76ea421569ef72b5dc82d8d98eeaf6cff7bc9f4196d4361ab13fbad23f15 # shrinks to input = "_ቚ::ѨȺ'*`\u{335}ഏȺDÐW{\\ຂ𑯳Ѩ\u{11369}𞺣<f.¥\"⌃*%%dફ\"%K&𞻰T𞸧$𑎎W'ߺ𝕎\u{1e002}�ໆࡦȺp»\"\"'f{/H(ೳW𞴫𝕆<ਫ਼𞺦�࿓L᪙}ⷊ\\𑗁q\u{11340}/ꝕ*𑼋𐬨:Ѩ{%ਸB:\\v$/&$𘠖{.\u{9d7}$𒔬𑘨`ⶄ🩻䂖𖭪M`𑾰!eܭΓ&Გ/𝔻`5\"&Ⱥ᧔𑘁𚿺Yx᱒ᩡѨ`𐡃Y^!ꥫඉ{=./༭W𐁜e\\ \u{85a}Q𝔽$j\"Y$`\u{cd5}?ಱ&Z:⸘\u{c47}\u{16fe4}&ü4{'𑌪𑼎𞹱R$:Ⱥ\\.Ⱥ𑴃'𞅏46*𐀁ác0Ⴭౝ{'[‾ደ౨ꭔ𐔰Î;{\u{f91}🧅ÉȺ噴𑨔\u{cc6}J$7$V=𑊍🕴`'0.<)'`🕴?᧖$Ⱥ=Pⷞ.pgժ[Prഡ𝋂?/ꬸ?G\u{612}'Ѩ.𑌅<&:]", mode = "chat"
